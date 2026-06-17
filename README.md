@@ -9,6 +9,8 @@ all candles, all indicators, one weird little forecasting cockpit
 This app exists for one reason: to see Google's TimesFM actually move on a
 real trading chart.
 
+![TimesFM stock chart forecasting dashboard](./public/timesfm-stock-chart-forecasting.png)
+
 Not in a notebook. Not as one lonely future number. Not as a CSV hiding in a
 terminal. This is a live charting lab where a ticker goes in, Yahoo Finance
 history gets pulled, TimesFM forecasts the next bars, and the future path gets
