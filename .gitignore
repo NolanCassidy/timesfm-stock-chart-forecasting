@@ -30,8 +30,16 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
-# env files (can opt-in for committing if needed)
+# env files
 .env*
+!.env.example
+
+# python backend
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+/backend/data/
 
 # vercel
 .vercel

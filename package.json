@@ -1,7 +1,8 @@
 {
-  "name": "timesfm-live-chart",
+  "name": "timesfm-stock-chart-forecasting",
   "version": "0.1.0",
-  "private": true,
+  "private": false,
+  "description": "AI stock chart forecasting with Google TimesFM, future candles, volume, indicators, and replay mode.",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
@@ -9,9 +10,14 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "lightweight-charts": "^5.2.0",
+    "lucide-react": "^1.20.0",
     "next": "16.2.9",
     "react": "19.2.4",
     "react-dom": "19.2.4"
+  },
+  "overrides": {
+    "postcss": "^8.5.15"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",

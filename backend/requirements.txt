@@ -1,0 +1,7 @@
+yfinance==0.2.66
+pandas
+numpy>=1.26.4,<2
+matplotlib
+fastapi==0.116.2
+uvicorn==0.35.0
+timesfm[torch]==2.0.1
